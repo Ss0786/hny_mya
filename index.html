@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy New Year Arju 💖</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1 class="glow">🎆 Happy New Year 🎆</h1>
+    <h2 class="year">2026</h2>
+
+    <!-- 💖 HER NAME -->
+    <h2 class="name-glow">💖 Arju 💖</h2>
+
+    <!-- ⏳ COUNTDOWN -->
+    <div id="countdown" class="countdown"></div>
+
+    <p class="hint">Tap all 3 hearts to unlock my love 💌</p>
+
+    <div class="buttons">
+      <button class="tap-btn">💖</button>
+      <button class="tap-btn">💞</button>
+      <button class="tap-btn">💗</button>
+    </div>
+
+    <button id="revealBtn" class="hidden">🎁 Open My Heart 🎁</button>
+
+    <!-- 💝 LOVE SECTION -->
+    <div id="loveBox" class="hidden">
+      <img 
+        src="https://media.giphy.com/media/A1nxGRuSrlQmRdCm3z/giphy.gif"
+        class="hug-gif"
+        alt="New Year Hug"
+      />
+      <div id="loveLines" class="love-lines"></div>
+    </div>
+
+    <!-- 🎶 BACKGROUND MUSIC -->
+    <div id="music" class="hidden">
+      <iframe
+        id="sc-player"
+        width="100%"
+        height="300"
+        frameborder="no"
+        allow="autoplay"
+        src="">
+      </iframe>
+    </div>
+  </div>
+
+  <canvas id="fireworks"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
